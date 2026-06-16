@@ -4,7 +4,7 @@ Selectively apply animated visual effects to a Flutter widget subtree, with per-
 
 [![pub package](https://img.shields.io/pub/v/veil.svg)](https://pub.dev/packages/veil)
 [![pub points](https://img.shields.io/pub/points/veil)](https://pub.dev/packages/veil/score)
-[![popularity](https://img.shields.io/pub/popularity/veil)](https://pub.dev/packages/veil/score)
+[![downloads](https://img.shields.io/pub/dm/veil)](https://pub.dev/packages/veil/score)
 [![likes](https://img.shields.io/pub/likes/veil)](https://pub.dev/packages/veil/score)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
