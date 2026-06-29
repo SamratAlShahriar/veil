@@ -26,3 +26,7 @@ topics:
   - filter
   - effects
   - widget
+
+screenshots:
+  - description: 'Veil demo'
+    path: screenshots/demo.gif
