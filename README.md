@@ -12,7 +12,9 @@ Selectively apply animated visual effects to a Flutter widget subtree, with per-
 
 ## Preview
 
-<img src="https://raw.githubusercontent.com/SamratAlShahriar/veil/main/screenshots/demo.gif" width="320" alt="veil demo">
+<p align="left">
+  <img src="https://raw.githubusercontent.com/SamratAlShahriar/veil/main/screenshots/demo.gif" height="320" alt="veil demo">
+</p>
 
 ## Features
 
