@@ -23,7 +23,7 @@ coverage/
 build/
 
 # Screenshots — used in README, not needed in package
-screenshots/
+#screenshots/
 
 # Example platform folders — not needed in published package
 example/android/
