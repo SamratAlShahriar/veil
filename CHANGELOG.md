@@ -1,3 +1,8 @@
+## 1.1.1
+
+* Added automated publishing via GitHub Actions with OIDC.
+* Minor internal updates and optimizations.
+
 ## 1.1.0
 
 * Added `blurSigma` param to `Veil` — animated gaussian blur effect
